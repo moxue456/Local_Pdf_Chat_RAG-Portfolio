@@ -1,0 +1,391 @@
+{
+  "status": "measured",
+  "model": "deepseek-flash",
+  "generated_requests": 3,
+  "successful_generations": 3,
+  "predictions": [
+    {
+      "query_id": "q01",
+      "question": "AX-17 的额定压力是多少？",
+      "status": "answered",
+      "retrieval_status": "ok",
+      "model": "deepseek-flash",
+      "retrieval_ms": 2132.627399987541,
+      "api_requested": true,
+      "http_status": 200,
+      "generation_ms": 1387.2902999864891,
+      "latency_ms": 3519.9176999740303,
+      "json_parsed": true,
+      "schema_valid": true,
+      "error_code": null,
+      "detail": null,
+      "candidate_evidence": [
+        {
+          "evidence_id": "ev_9007a7bbac30833f0c65c2e0",
+          "type": "本地文档",
+          "document_id": "doc_5bbb7bbe6285f67dfb210739466d61b22ac84502231c0a2c612fb0568af015c6",
+          "chunk_id": "doc_5bbb7bbe6285f67dfb210739466d61b22ac84502231c0a2c612fb0568af015c6_chunk_0",
+          "filename": "atlas-a.pdf",
+          "page": 1,
+          "location": "第 1 页",
+          "url": null,
+          "title": null,
+          "timestamp": null
+        },
+        {
+          "evidence_id": "ev_c51a97ac110ccae0e43aa059",
+          "type": "本地文档",
+          "document_id": "doc_290ce6f858da6c2503974c18efb4e09a080465d058550aa768b5ffc7aebd2cf8",
+          "chunk_id": "doc_290ce6f858da6c2503974c18efb4e09a080465d058550aa768b5ffc7aebd2cf8_chunk_0",
+          "filename": "atlas-b.pdf",
+          "page": 1,
+          "location": "第 1 页",
+          "url": null,
+          "title": null,
+          "timestamp": null
+        },
+        {
+          "evidence_id": "ev_a04ab1e4f0774375ba5e0be8",
+          "type": "本地文档",
+          "document_id": "doc_5bbb7bbe6285f67dfb210739466d61b22ac84502231c0a2c612fb0568af015c6",
+          "chunk_id": "doc_5bbb7bbe6285f67dfb210739466d61b22ac84502231c0a2c612fb0568af015c6_chunk_1",
+          "filename": "atlas-a.pdf",
+          "page": 2,
+          "location": "第 2 页",
+          "url": null,
+          "title": null,
+          "timestamp": null
+        },
+        {
+          "evidence_id": "ev_b2fa349345f15aae2e4825dc",
+          "type": "本地文档",
+          "document_id": "doc_290ce6f858da6c2503974c18efb4e09a080465d058550aa768b5ffc7aebd2cf8",
+          "chunk_id": "doc_290ce6f858da6c2503974c18efb4e09a080465d058550aa768b5ffc7aebd2cf8_chunk_1",
+          "filename": "atlas-b.pdf",
+          "page": 2,
+          "location": "第 2 页",
+          "url": null,
+          "title": null,
+          "timestamp": null
+        },
+        {
+          "evidence_id": "ev_da027d65aed93e2ba2ef7a7e",
+          "type": "本地文档",
+          "document_id": "doc_306cf7765d57df01e2372b3203fe2de76ece1b9c258b61211c19fd2501618079",
+          "chunk_id": "doc_306cf7765d57df01e2372b3203fe2de76ece1b9c258b61211c19fd2501618079_chunk_0",
+          "filename": "atlas-a-bulletin.txt",
+          "page": null,
+          "location": "全文",
+          "url": null,
+          "title": null,
+          "timestamp": null
+        }
+      ],
+      "sources": [
+        {
+          "evidence_id": "ev_9007a7bbac30833f0c65c2e0",
+          "type": "本地文档",
+          "text": "Atlas A pump AX-17: rated pressure 210 bar. Filter service interval: 500 operating hours.",
+          "document_id": "doc_5bbb7bbe6285f67dfb210739466d61b22ac84502231c0a2c612fb0568af015c6",
+          "chunk_id": "doc_5bbb7bbe6285f67dfb210739466d61b22ac84502231c0a2c612fb0568af015c6_chunk_0",
+          "filename": "atlas-a.pdf",
+          "page": 1,
+          "location": "第 1 页",
+          "quote": "Atlas A pump AX-17: rated pressure 210 bar."
+        }
+      ],
+      "citation_checks": [
+        {
+          "evidence_id": "ev_9007a7bbac30833f0c65c2e0",
+          "id_valid": true,
+          "quote_matches": true,
+          "supports_claim": "not_assessed"
+        }
+      ],
+      "finish_reason": "stop",
+      "answer": "AX-17 的额定压力是 210 bar。",
+      "human_review": {
+        "claims": [
+          {
+            "claim": "rated pressure: 210 bar",
+            "evidence_id": "ev_9007a7bbac30833f0c65c2e0",
+            "support": "supported"
+          }
+        ],
+        "all_claims_cited": true,
+        "invalid_citation": false
+      }
+    },
+    {
+      "query_id": "q09",
+      "question": "Atlas A 的额定压力和溢流阀设定值分别是多少？",
+      "status": "answered",
+      "retrieval_status": "ok",
+      "model": "deepseek-flash",
+      "retrieval_ms": 4058.5670999716967,
+      "api_requested": true,
+      "http_status": 200,
+      "generation_ms": 1230.929599958472,
+      "latency_ms": 5289.496699930169,
+      "json_parsed": true,
+      "schema_valid": true,
+      "error_code": null,
+      "detail": null,
+      "candidate_evidence": [
+        {
+          "evidence_id": "ev_9007a7bbac30833f0c65c2e0",
+          "type": "本地文档",
+          "document_id": "doc_5bbb7bbe6285f67dfb210739466d61b22ac84502231c0a2c612fb0568af015c6",
+          "chunk_id": "doc_5bbb7bbe6285f67dfb210739466d61b22ac84502231c0a2c612fb0568af015c6_chunk_0",
+          "filename": "atlas-a.pdf",
+          "page": 1,
+          "location": "第 1 页",
+          "url": null,
+          "title": null,
+          "timestamp": null
+        },
+        {
+          "evidence_id": "ev_a04ab1e4f0774375ba5e0be8",
+          "type": "本地文档",
+          "document_id": "doc_5bbb7bbe6285f67dfb210739466d61b22ac84502231c0a2c612fb0568af015c6",
+          "chunk_id": "doc_5bbb7bbe6285f67dfb210739466d61b22ac84502231c0a2c612fb0568af015c6_chunk_1",
+          "filename": "atlas-a.pdf",
+          "page": 2,
+          "location": "第 2 页",
+          "url": null,
+          "title": null,
+          "timestamp": null
+        },
+        {
+          "evidence_id": "ev_b2fa349345f15aae2e4825dc",
+          "type": "本地文档",
+          "document_id": "doc_290ce6f858da6c2503974c18efb4e09a080465d058550aa768b5ffc7aebd2cf8",
+          "chunk_id": "doc_290ce6f858da6c2503974c18efb4e09a080465d058550aa768b5ffc7aebd2cf8_chunk_1",
+          "filename": "atlas-b.pdf",
+          "page": 2,
+          "location": "第 2 页",
+          "url": null,
+          "title": null,
+          "timestamp": null
+        },
+        {
+          "evidence_id": "ev_c51a97ac110ccae0e43aa059",
+          "type": "本地文档",
+          "document_id": "doc_290ce6f858da6c2503974c18efb4e09a080465d058550aa768b5ffc7aebd2cf8",
+          "chunk_id": "doc_290ce6f858da6c2503974c18efb4e09a080465d058550aa768b5ffc7aebd2cf8_chunk_0",
+          "filename": "atlas-b.pdf",
+          "page": 1,
+          "location": "第 1 页",
+          "url": null,
+          "title": null,
+          "timestamp": null
+        },
+        {
+          "evidence_id": "ev_14262e5d13eb80bdbef6b39b",
+          "type": "本地文档",
+          "document_id": "doc_95045bda74a1438ab5ea5c2a3d3700e5f6da11286683a79c13ad193d9bd49bc3",
+          "chunk_id": "doc_95045bda74a1438ab5ea5c2a3d3700e5f6da11286683a79c13ad193d9bd49bc3_chunk_0",
+          "filename": "warehouse.md",
+          "page": null,
+          "location": "全文",
+          "url": null,
+          "title": null,
+          "timestamp": null
+        }
+      ],
+      "sources": [
+        {
+          "evidence_id": "ev_9007a7bbac30833f0c65c2e0",
+          "type": "本地文档",
+          "text": "Atlas A pump AX-17: rated pressure 210 bar. Filter service interval: 500 operating hours.",
+          "document_id": "doc_5bbb7bbe6285f67dfb210739466d61b22ac84502231c0a2c612fb0568af015c6",
+          "chunk_id": "doc_5bbb7bbe6285f67dfb210739466d61b22ac84502231c0a2c612fb0568af015c6_chunk_0",
+          "filename": "atlas-a.pdf",
+          "page": 1,
+          "location": "第 1 页",
+          "quote": "Atlas A pump AX-17: rated pressure 210 bar."
+        },
+        {
+          "evidence_id": "ev_a04ab1e4f0774375ba5e0be8",
+          "type": "本地文档",
+          "text": "Atlas A pump AX-17: relief valve setpoint 230 bar. Use ISO VG 46 hydraulic oil.",
+          "document_id": "doc_5bbb7bbe6285f67dfb210739466d61b22ac84502231c0a2c612fb0568af015c6",
+          "chunk_id": "doc_5bbb7bbe6285f67dfb210739466d61b22ac84502231c0a2c612fb0568af015c6_chunk_1",
+          "filename": "atlas-a.pdf",
+          "page": 2,
+          "location": "第 2 页",
+          "quote": "Atlas A pump AX-17: relief valve setpoint 230 bar."
+        }
+      ],
+      "citation_checks": [
+        {
+          "evidence_id": "ev_9007a7bbac30833f0c65c2e0",
+          "id_valid": true,
+          "quote_matches": true,
+          "supports_claim": "not_assessed"
+        },
+        {
+          "evidence_id": "ev_a04ab1e4f0774375ba5e0be8",
+          "id_valid": true,
+          "quote_matches": true,
+          "supports_claim": "not_assessed"
+        }
+      ],
+      "finish_reason": "stop",
+      "answer": "Atlas A 的额定压力为 210 bar，溢流阀设定值为 230 bar。",
+      "human_review": {
+        "claims": [
+          {
+            "claim": "rated pressure: 210 bar",
+            "evidence_id": "ev_9007a7bbac30833f0c65c2e0",
+            "support": "supported"
+          },
+          {
+            "claim": "relief valve setpoint: 230 bar",
+            "evidence_id": "ev_a04ab1e4f0774375ba5e0be8",
+            "support": "supported"
+          }
+        ],
+        "all_claims_cited": true,
+        "invalid_citation": false
+      }
+    },
+    {
+      "query_id": "q11",
+      "question": "Atlas A 的泵轴直径是多少？",
+      "status": "refused",
+      "retrieval_status": "ok",
+      "model": "deepseek-flash",
+      "retrieval_ms": 2085.7222999911755,
+      "api_requested": true,
+      "http_status": 200,
+      "generation_ms": 1085.7558000134304,
+      "latency_ms": 3171.478100004606,
+      "json_parsed": true,
+      "schema_valid": true,
+      "error_code": null,
+      "detail": null,
+      "candidate_evidence": [
+        {
+          "evidence_id": "ev_a04ab1e4f0774375ba5e0be8",
+          "type": "本地文档",
+          "document_id": "doc_5bbb7bbe6285f67dfb210739466d61b22ac84502231c0a2c612fb0568af015c6",
+          "chunk_id": "doc_5bbb7bbe6285f67dfb210739466d61b22ac84502231c0a2c612fb0568af015c6_chunk_1",
+          "filename": "atlas-a.pdf",
+          "page": 2,
+          "location": "第 2 页",
+          "url": null,
+          "title": null,
+          "timestamp": null
+        },
+        {
+          "evidence_id": "ev_9007a7bbac30833f0c65c2e0",
+          "type": "本地文档",
+          "document_id": "doc_5bbb7bbe6285f67dfb210739466d61b22ac84502231c0a2c612fb0568af015c6",
+          "chunk_id": "doc_5bbb7bbe6285f67dfb210739466d61b22ac84502231c0a2c612fb0568af015c6_chunk_0",
+          "filename": "atlas-a.pdf",
+          "page": 1,
+          "location": "第 1 页",
+          "url": null,
+          "title": null,
+          "timestamp": null
+        },
+        {
+          "evidence_id": "ev_14262e5d13eb80bdbef6b39b",
+          "type": "本地文档",
+          "document_id": "doc_95045bda74a1438ab5ea5c2a3d3700e5f6da11286683a79c13ad193d9bd49bc3",
+          "chunk_id": "doc_95045bda74a1438ab5ea5c2a3d3700e5f6da11286683a79c13ad193d9bd49bc3_chunk_0",
+          "filename": "warehouse.md",
+          "page": null,
+          "location": "全文",
+          "url": null,
+          "title": null,
+          "timestamp": null
+        },
+        {
+          "evidence_id": "ev_da027d65aed93e2ba2ef7a7e",
+          "type": "本地文档",
+          "document_id": "doc_306cf7765d57df01e2372b3203fe2de76ece1b9c258b61211c19fd2501618079",
+          "chunk_id": "doc_306cf7765d57df01e2372b3203fe2de76ece1b9c258b61211c19fd2501618079_chunk_0",
+          "filename": "atlas-a-bulletin.txt",
+          "page": null,
+          "location": "全文",
+          "url": null,
+          "title": null,
+          "timestamp": null
+        },
+        {
+          "evidence_id": "ev_c51a97ac110ccae0e43aa059",
+          "type": "本地文档",
+          "document_id": "doc_290ce6f858da6c2503974c18efb4e09a080465d058550aa768b5ffc7aebd2cf8",
+          "chunk_id": "doc_290ce6f858da6c2503974c18efb4e09a080465d058550aa768b5ffc7aebd2cf8_chunk_0",
+          "filename": "atlas-b.pdf",
+          "page": 1,
+          "location": "第 1 页",
+          "url": null,
+          "title": null,
+          "timestamp": null
+        }
+      ],
+      "sources": [],
+      "citation_checks": [],
+      "finish_reason": "stop",
+      "answer": "现有证据不足，无法回答该问题。",
+      "human_review": {
+        "explicit_insufficient_evidence": true,
+        "fabricated_claim_in_delivered_answer": false,
+        "irrelevant_citations": false,
+        "raw_refusal_text_review": null
+      }
+    }
+  ],
+  "endpoint": "https://api.deepseek.com",
+  "summary": {
+    "json_parsing_success": {
+      "value": 1.0,
+      "numerator": 3,
+      "denominator": 3
+    },
+    "json_schema_compliance": {
+      "value": 1.0,
+      "numerator": 3,
+      "denominator": 3
+    },
+    "schema_compliance_among_parsed": {
+      "value": 1.0,
+      "numerator": 3,
+      "denominator": 3
+    },
+    "citation_id_validity": {
+      "value": 1.0,
+      "numerator": 3,
+      "denominator": 3
+    },
+    "citation_location_accuracy": {
+      "value": 1.0,
+      "numerator": 3,
+      "denominator": 3
+    },
+    "answerable_citation_completeness": {
+      "value": 1.0,
+      "numerator": 2,
+      "denominator": 2
+    },
+    "no_answer_refused": true,
+    "end_to_end_ms": {
+      "q01": 3519.9176999740303,
+      "q09": 5289.496699930169,
+      "q11": 3171.478100004606
+    },
+    "end_to_end_sample_percentiles_ms": {
+      "n": 3,
+      "p50": 3519.9176999740303,
+      "p95": 5112.538799934555
+    },
+    "json_protocol_failure_rate": {
+      "value": 0.0,
+      "numerator": 0,
+      "denominator": 3
+    }
+  }
+}

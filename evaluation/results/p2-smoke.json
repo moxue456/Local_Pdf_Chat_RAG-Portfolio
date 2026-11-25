@@ -1,0 +1,14 @@
+{
+  "endpoint": "http://127.0.0.1:11434/api/tags",
+  "query_ids": [
+    "q01",
+    "q09",
+    "q11"
+  ],
+  "generated_requests": 0,
+  "predictions": [],
+  "summary": null,
+  "status": "blocked",
+  "json_protocol_failure_rate": null,
+  "reason": "ConnectionError: HTTPConnectionPool(host='127.0.0.1', port=11434): Max retries exceeded with url: /api/tags (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=11434): Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。\"))"
+}

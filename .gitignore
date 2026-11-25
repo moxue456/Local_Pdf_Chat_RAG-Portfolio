@@ -1,0 +1,30 @@
+# 环境与依赖
+.env
+rag_env/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# 模型缓存
+.cache/
+models/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local browser verification artifacts
+.playwright-cli/
+output/playwright/
