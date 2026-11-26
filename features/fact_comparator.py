@@ -98,7 +98,7 @@ def compare_facts(fact1, fact2, model_choice="deepseek"):
 
     status = result.get("status")
 
-    if status not in allowed_statuses:
+    if not isinstance(status, str) or status not in allowed_statuses:
         raise ValueError(f"模型返回了不支持的状态：{status}")
 
     if not isinstance(result.get("reason"), str):
@@ -114,10 +114,12 @@ def compare_facts(fact1, fact2, model_choice="deepseek"):
         raise ValueError("supporting_evidence 必须是数组")
 
     # 建立来源编号与原文证据的对应关系
-    source_evidence = {
-        fact1.get("source_id"): fact1.get("evidence", ""),
-        fact2.get("source_id"): fact2.get("evidence", "")
-    }
+    source_evidence = {}
+    for fact in (fact1, fact2):
+        source_id = fact.get("source_id")
+        original_text = fact.get("evidence")
+        if isinstance(source_id, str) and isinstance(original_text, str):
+            source_evidence.setdefault(source_id, []).append(original_text)
 
     for item in supporting_evidence:
         if not isinstance(item, dict):
@@ -126,15 +128,13 @@ def compare_facts(fact1, fact2, model_choice="deepseek"):
         source_id = item.get("source_id")
         quote = item.get("quote")
 
-        if source_id not in source_evidence:
+        if not isinstance(source_id, str) or source_id not in source_evidence:
             raise ValueError(f"证据引用了不存在的来源：{source_id}")
 
         if not isinstance(quote, str) or not quote.strip():
             raise ValueError("证据引用内容不能为空")
 
-        original_text = source_evidence[source_id]
-
-        if quote not in original_text:
+        if not any(quote in excerpt for excerpt in source_evidence[source_id]):
             raise ValueError(
                 f"模型引用的内容不在原文中，来源：{source_id}，引用：{quote}"
             )
