@@ -58,11 +58,25 @@
         "统计对象": "同一批100台设备",
         "计算方法": "成功启动设备数/参与测试设备总数"
       },
-      "evidence": "2025年甲型号挖掘机低温环境下的启动成功率为90%。"
+      "evidence": "2025年，甲型号挖掘机在低温环境下，对同一批100台设备按成功启动设备数除以参与测试设备总数计算，启动成功率为90%。"
     },
     "expected_status": "no_conflict",
-    "review_note": "Structured facts agree; the shorter second quotation does not independently establish every condition.",
-    "observed_status": null
+    "review_note": "原文补齐结构化字段已有的设备批次和计算方法，两条事实的条件及数值一致。",
+    "observed_status": null,
+    "original_second": {
+      "source_id": "S3",
+      "subject": "甲型号挖掘机",
+      "predicate": "启动成功率",
+      "value": "90%",
+      "conditions": {
+        "时间": "2025年",
+        "环境": "低温环境下",
+        "统计对象": "同一批100台设备",
+        "计算方法": "成功启动设备数/参与测试设备总数"
+      },
+      "evidence": "2025年甲型号挖掘机低温环境下的启动成功率为90%。"
+    },
+    "original_review_note": "Structured facts agree; the shorter second quotation does not independently establish every condition."
   },
   {
     "case_id": "fc03",
@@ -151,13 +165,27 @@
       "value": "0.9（比例值）",
       "conditions": {
         "时间": "2025年",
+        "环境": "低温环境下",
+        "统计对象": "同一批100台设备",
+        "计算方法": "成功启动设备数/参与测试设备总数"
+      },
+      "evidence": "2025年，甲型号挖掘机在低温环境下，对同一批100台设备按成功启动设备数除以参与测试设备总数计算，启动成功率为0.9（即90%）。"
+    },
+    "expected_status": "no_conflict",
+    "review_note": "在字段和原文中同时补齐设备批次及计算方法，使数值表达方式成为唯一差异。",
+    "observed_status": null,
+    "original_second": {
+      "source_id": "S6",
+      "subject": "甲型号挖掘机",
+      "predicate": "启动成功率",
+      "value": "0.9（比例值）",
+      "conditions": {
+        "时间": "2025年",
         "环境": "低温环境下"
       },
       "evidence": "2025年甲型号挖掘机低温环境下的启动成功率为0.9（即90%）。"
     },
-    "expected_status": "no_conflict",
-    "review_note": "0.9 equals 90% numerically; the second fact omits population and computation. The label assumes comparable scope, so record a defensible needs_more_info separately.",
-    "observed_status": null
+    "original_review_note": "0.9 equals 90% numerically; the second fact omits population and computation. The label assumes comparable scope, so record a defensible needs_more_info separately."
   },
   {
     "case_id": "fc06",
