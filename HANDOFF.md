@@ -14,3 +14,9 @@ P2-005 已推送并完成核验。首提 d2203461afeecede471b81c5ff708b24ab18910
 修复同 ID 的两段证据相互覆盖，逐字检查各段且不拼接。非字符串状态与引用来源按无效输出处理，避免不可哈希类型异常。Windows 默认文本写入产生 CRLF 导致初次 diff --check 失败，转换本次四个修改文件为 LF 后通过。
 
 项目 Python 使用 .venv/p0-test/run_p0.py 离线启动器，定向 tests/test_fact_comparator_offline.py --tb=short 为 18 通过（0.15 秒），完整 --tb=short 为 67 通过（19.14 秒），均无失败或跳过。未读取 .env 或调用模型。三态语义准确率、空证据策略与事实级定位仍待独立验证。分支 codex/issue-3-fact-comparator，未提交或推送。
+
+## Issue #3 · 冻结启动验收
+
+2026-11-27 在运行相关 25 个本地文件与 PR HEAD `ee4cc7a28a935d33d55b6aa004c87f4b81d4edd6` 的 Git blob SHA 全部一致后执行隔离启动验收。Gradio 从 `rag_demo.demo` 以 `demo.launch(server_name="127.0.0.1", server_port=<空闲端口>, share=False, inbrowser=False, css=CSS, js=THEME_JS)` 启动，`GET /` 与 `/config` 均为 200，配置包含组件。FastAPI 从 `api_router.app` 以 `uvicorn.run(app, host="127.0.0.1", port=<空闲端口>)` 启动，状态与 OpenAPI 均为 200；两页合成 PDF 上传为 200，实际解析并发布 FAISS/BM25 索引，状态显示 2 块；空白上传返回 422，索引仍为 2 块。禁用 dotenv、后端探测和模型下载，使用固定数组替代文档 embedding。未运行真实回答或 Ollama；两进程均已停止。
+
+`compare_facts` 尚未接入主问答，主链仍使用规则冲突检测。独立语义评测只有六题，5/6 正确，保留 fc01 错例。CPU CrossEncoder p95 约 8.4 秒，Ollama 未验证，原 PDF 和四张截图因授权待确认未发布。本轮只更新文档，等待审查者批准合并。

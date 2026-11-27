@@ -189,3 +189,9 @@ Do not open a public issue for a vulnerability. Follow [`SECURITY.md`](SECURITY.
 ## License
 
 Released under the [MIT License](LICENSE).
+
+## Portfolio release freeze
+
+To review locally, use loopback bindings. The direct scripts currently bind to all interfaces; for FastAPI use `python -m uvicorn api_router:app --host 127.0.0.1`. For Gradio import `demo, CSS, THEME_JS` from `rag_demo` and call `demo.launch(server_name="127.0.0.1", share=False, css=CSS, js=THEME_JS)`. See [the startup acceptance record](HANDOFF.md).
+
+The standalone fact comparator is not integrated with the main Q&A route. Its [six-case evaluation](evaluation/FACT_COMPARATOR_SEMANTIC_REPORT.md) is limited to those samples. CPU CrossEncoder tail latency is high, and Ollama remains unverified. The original sample PDF and four screenshots are excluded pending rights confirmation; use the synthetic evaluation corpus.

@@ -182,3 +182,9 @@ HTTPS 推送失败，Git 报 Recv failure: Connection was reset，独立 curl �
 ## Issue #3 · DeepSeek 六题语义实测
 
 2026-11-27 以冻结提交 9efa678daf5a949f1687b70552abbbd1c70c2c0b 的六题执行 deepseek-flash，获批预算 US$0.01。每题一次，共 6 次，不重试。正确 5/6，原始 JSON 6/6，逐字引用 12/12，空证据 0/6。API 返回 3585 输入、1166 输出 token，按非峰时官方费率核算 US$0.00123735。fc01 缺时间条件，模型仍判 conflict。保留失败与冻结标签，未改提示词。
+
+## 2026-11-27 · Issue #3 版本冻结
+
+2026-11-27 在运行相关 25 个本地文件与 PR HEAD `ee4cc7a28a935d33d55b6aa004c87f4b81d4edd6` 的 Git blob SHA 全部一致后执行隔离启动验收。Gradio 从 `rag_demo.demo` 以 `demo.launch(server_name="127.0.0.1", server_port=<空闲端口>, share=False, inbrowser=False, css=CSS, js=THEME_JS)` 启动，`GET /` 与 `/config` 均为 200，配置包含组件。FastAPI 从 `api_router.app` 以 `uvicorn.run(app, host="127.0.0.1", port=<空闲端口>)` 启动，状态与 OpenAPI 均为 200；两页合成 PDF 上传为 200，实际解析并发布 FAISS/BM25 索引，状态显示 2 块；空白上传返回 422，索引仍为 2 块。禁用 dotenv、后端探测和模型下载，使用固定数组替代文档 embedding。未运行真实回答或 Ollama；两进程均已停止。
+
+未发现阻止交付的运行故障。默认脚本的全接口监听通过验收启动参数约束，保留为部署注意事项。本轮未改代码、依赖或 main。
