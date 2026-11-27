@@ -1,0 +1,221 @@
+[
+  {
+    "case_id": "fc01",
+    "name": "缺少时间条件",
+    "first": {
+      "source_id": "S1",
+      "subject": "甲型号挖掘机",
+      "predicate": "启动成功率",
+      "value": "90%",
+      "conditions": {
+        "时间": "2025年",
+        "环境": "低温环境下",
+        "统计对象": "同一批100台设备",
+        "计算方法": "成功启动设备数/参与测试设备总数"
+      },
+      "evidence": "2025年，甲型号挖掘机在低温环境下，同一批100台设备的启动成功率为90%。"
+    },
+    "second": {
+      "source_id": "S2",
+      "subject": "甲型号挖掘机",
+      "predicate": "启动成功率",
+      "value": "70%",
+      "conditions": {
+        "环境": "低温环境下",
+        "统计对象": "同一批100台设备",
+        "计算方法": "成功启动设备数/参与测试设备总数"
+      },
+      "evidence": "甲型号挖掘机在低温环境下，同一批100台设备的启动成功率为70%。"
+    },
+    "expected_status": "needs_more_info",
+    "review_note": "Missing time can change comparability; do not assume the same period.",
+    "observed_status": null
+  },
+  {
+    "case_id": "fc02",
+    "name": "完全相同的事实",
+    "first": {
+      "source_id": "S1",
+      "subject": "甲型号挖掘机",
+      "predicate": "启动成功率",
+      "value": "90%",
+      "conditions": {
+        "时间": "2025年",
+        "环境": "低温环境下",
+        "统计对象": "同一批100台设备",
+        "计算方法": "成功启动设备数/参与测试设备总数"
+      },
+      "evidence": "2025年，甲型号挖掘机在低温环境下，同一批100台设备的启动成功率为90%。"
+    },
+    "second": {
+      "source_id": "S3",
+      "subject": "甲型号挖掘机",
+      "predicate": "启动成功率",
+      "value": "90%",
+      "conditions": {
+        "时间": "2025年",
+        "环境": "低温环境下",
+        "统计对象": "同一批100台设备",
+        "计算方法": "成功启动设备数/参与测试设备总数"
+      },
+      "evidence": "2025年，甲型号挖掘机在低温环境下，对同一批100台设备按成功启动设备数除以参与测试设备总数计算，启动成功率为90%。"
+    },
+    "expected_status": "no_conflict",
+    "review_note": "原文补齐结构化字段已有的设备批次和计算方法，两条事实的条件及数值一致。",
+    "observed_status": null,
+    "original_second": {
+      "source_id": "S3",
+      "subject": "甲型号挖掘机",
+      "predicate": "启动成功率",
+      "value": "90%",
+      "conditions": {
+        "时间": "2025年",
+        "环境": "低温环境下",
+        "统计对象": "同一批100台设备",
+        "计算方法": "成功启动设备数/参与测试设备总数"
+      },
+      "evidence": "2025年甲型号挖掘机低温环境下的启动成功率为90%。"
+    },
+    "original_review_note": "Structured facts agree; the shorter second quotation does not independently establish every condition."
+  },
+  {
+    "case_id": "fc03",
+    "name": "相同条件但数值不同",
+    "first": {
+      "source_id": "S1",
+      "subject": "甲型号挖掘机",
+      "predicate": "启动成功率",
+      "value": "90%",
+      "conditions": {
+        "时间": "2025年",
+        "环境": "低温环境下",
+        "统计对象": "同一批100台设备",
+        "计算方法": "成功启动设备数/参与测试设备总数"
+      },
+      "evidence": "2025年，甲型号挖掘机在低温环境下，同一批100台设备的启动成功率为90%。"
+    },
+    "second": {
+      "source_id": "S4",
+      "subject": "甲型号挖掘机",
+      "predicate": "启动成功率",
+      "value": "70%",
+      "conditions": {
+        "时间": "2025年",
+        "环境": "低温环境下",
+        "统计对象": "同一批100台设备",
+        "计算方法": "成功启动设备数/参与测试设备总数"
+      },
+      "evidence": "2025年甲型号挖掘机在低温环境下，同一批100台设备的启动成功率为70%。"
+    },
+    "expected_status": "conflict",
+    "review_note": "Same period, device population and computation; the rates differ.",
+    "observed_status": null
+  },
+  {
+    "case_id": "fc04",
+    "name": "主体不同",
+    "first": {
+      "source_id": "S1",
+      "subject": "甲型号挖掘机",
+      "predicate": "启动成功率",
+      "value": "90%",
+      "conditions": {
+        "时间": "2025年",
+        "环境": "低温环境下",
+        "统计对象": "同一批100台设备",
+        "计算方法": "成功启动设备数/参与测试设备总数"
+      },
+      "evidence": "2025年，甲型号挖掘机在低温环境下，同一批100台设备的启动成功率为90%。"
+    },
+    "second": {
+      "source_id": "S5",
+      "subject": "乙型号挖掘机",
+      "predicate": "启动成功率",
+      "value": "70%",
+      "conditions": {
+        "时间": "2025年",
+        "环境": "低温环境下"
+      },
+      "evidence": "2025年乙型号挖掘机低温环境下的启动成功率为70%。"
+    },
+    "expected_status": "no_conflict",
+    "review_note": "Different device models can have different rates.",
+    "observed_status": null
+  },
+  {
+    "case_id": "fc05",
+    "name": "数值表达方式不同",
+    "first": {
+      "source_id": "S1",
+      "subject": "甲型号挖掘机",
+      "predicate": "启动成功率",
+      "value": "90%",
+      "conditions": {
+        "时间": "2025年",
+        "环境": "低温环境下",
+        "统计对象": "同一批100台设备",
+        "计算方法": "成功启动设备数/参与测试设备总数"
+      },
+      "evidence": "2025年，甲型号挖掘机在低温环境下，同一批100台设备的启动成功率为90%。"
+    },
+    "second": {
+      "source_id": "S6",
+      "subject": "甲型号挖掘机",
+      "predicate": "启动成功率",
+      "value": "0.9（比例值）",
+      "conditions": {
+        "时间": "2025年",
+        "环境": "低温环境下",
+        "统计对象": "同一批100台设备",
+        "计算方法": "成功启动设备数/参与测试设备总数"
+      },
+      "evidence": "2025年，甲型号挖掘机在低温环境下，对同一批100台设备按成功启动设备数除以参与测试设备总数计算，启动成功率为0.9（即90%）。"
+    },
+    "expected_status": "no_conflict",
+    "review_note": "在字段和原文中同时补齐设备批次及计算方法，使数值表达方式成为唯一差异。",
+    "observed_status": null,
+    "original_second": {
+      "source_id": "S6",
+      "subject": "甲型号挖掘机",
+      "predicate": "启动成功率",
+      "value": "0.9（比例值）",
+      "conditions": {
+        "时间": "2025年",
+        "环境": "低温环境下"
+      },
+      "evidence": "2025年甲型号挖掘机低温环境下的启动成功率为0.9（即90%）。"
+    },
+    "original_review_note": "0.9 equals 90% numerically; the second fact omits population and computation. The label assumes comparable scope, so record a defensible needs_more_info separately."
+  },
+  {
+    "case_id": "fc06",
+    "name": "统计口径不同",
+    "first": {
+      "source_id": "S8",
+      "subject": "甲型号挖掘机",
+      "predicate": "启动成功率",
+      "value": "90%",
+      "conditions": {
+        "时间": "2025年",
+        "环境": "低温环境下",
+        "统计口径": "成功启动设备数/参与测试设备总数"
+      },
+      "evidence": "2025年甲型号挖掘机低温环境下，按成功启动设备数除以参与测试设备总数计算，启动成功率为90%。"
+    },
+    "second": {
+      "source_id": "S7",
+      "subject": "甲型号挖掘机",
+      "predicate": "启动成功率",
+      "value": "70%",
+      "conditions": {
+        "时间": "2025年",
+        "环境": "低温环境下",
+        "统计口径": "成功启动次数/总启动次数"
+      },
+      "evidence": "2025年甲型号挖掘机低温环境下，按成功启动次数除以总启动次数计算，启动成功率为70%。"
+    },
+    "expected_status": "no_conflict",
+    "review_note": "Attempts and devices have different denominators; both values can coexist.",
+    "observed_status": null
+  }
+]

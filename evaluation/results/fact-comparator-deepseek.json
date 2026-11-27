@@ -1,0 +1,158 @@
+{
+  "fixture_commit": "9efa678daf5a949f1687b70552abbbd1c70c2c0b",
+  "model": "deepseek-flash",
+  "budget_usd": "0.01",
+  "summary": {
+    "attempted": 6,
+    "correct": 5,
+    "json_valid": 6,
+    "citations_valid": 12,
+    "citations_total": 12,
+    "empty_evidence": 0,
+    "prompt_tokens": 3585,
+    "completion_tokens": 1166,
+    "total_tokens": 4751,
+    "prompt_cache_hit_tokens": 0,
+    "cost_usd": "0.00123735"
+  },
+  "rows": [
+    {
+      "case_id": "fc01",
+      "expected": "needs_more_info",
+      "actual": "conflict",
+      "json_valid": true,
+      "comparator_valid": true,
+      "evidence_count": 2,
+      "citations_valid": 2,
+      "empty_evidence": false,
+      "usage": {
+        "prompt_tokens": 589,
+        "completion_tokens": 218,
+        "total_tokens": 807,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 589
+      },
+      "cost_usd": "0.00021915",
+      "start_utc": "2026-11-27T11:47:16.182073+00:00",
+      "http_status": 200,
+      "error": null,
+      "tariff": "off_peak",
+      "latency_ms": 2033.25
+    },
+    {
+      "case_id": "fc02",
+      "expected": "no_conflict",
+      "actual": "no_conflict",
+      "json_valid": true,
+      "comparator_valid": true,
+      "evidence_count": 2,
+      "citations_valid": 2,
+      "empty_evidence": false,
+      "usage": {
+        "prompt_tokens": 615,
+        "completion_tokens": 198,
+        "total_tokens": 813,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 615
+      },
+      "cost_usd": "0.00021105",
+      "start_utc": "2026-11-27T11:47:18.215326+00:00",
+      "http_status": 200,
+      "error": null,
+      "tariff": "off_peak",
+      "latency_ms": 1348.37
+    },
+    {
+      "case_id": "fc03",
+      "expected": "conflict",
+      "actual": "conflict",
+      "json_valid": true,
+      "comparator_valid": true,
+      "evidence_count": 2,
+      "citations_valid": 2,
+      "empty_evidence": false,
+      "usage": {
+        "prompt_tokens": 601,
+        "completion_tokens": 185,
+        "total_tokens": 786,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 601
+      },
+      "cost_usd": "0.00020115",
+      "start_utc": "2026-11-27T11:47:19.564311+00:00",
+      "http_status": 200,
+      "error": null,
+      "tariff": "off_peak",
+      "latency_ms": 1281.19
+    },
+    {
+      "case_id": "fc04",
+      "expected": "no_conflict",
+      "actual": "no_conflict",
+      "json_valid": true,
+      "comparator_valid": true,
+      "evidence_count": 2,
+      "citations_valid": 2,
+      "empty_evidence": false,
+      "usage": {
+        "prompt_tokens": 568,
+        "completion_tokens": 156,
+        "total_tokens": 724,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 568
+      },
+      "cost_usd": "0.0001788",
+      "start_utc": "2026-11-27T11:47:20.846677+00:00",
+      "http_status": 200,
+      "error": null,
+      "tariff": "off_peak",
+      "latency_ms": 1228.46
+    },
+    {
+      "case_id": "fc05",
+      "expected": "no_conflict",
+      "actual": "no_conflict",
+      "json_valid": true,
+      "comparator_valid": true,
+      "evidence_count": 2,
+      "citations_valid": 2,
+      "empty_evidence": false,
+      "usage": {
+        "prompt_tokens": 626,
+        "completion_tokens": 196,
+        "total_tokens": 822,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 626
+      },
+      "cost_usd": "0.0002115",
+      "start_utc": "2026-11-27T11:47:22.075518+00:00",
+      "http_status": 200,
+      "error": null,
+      "tariff": "off_peak",
+      "latency_ms": 1505.88
+    },
+    {
+      "case_id": "fc06",
+      "expected": "no_conflict",
+      "actual": "no_conflict",
+      "json_valid": true,
+      "comparator_valid": true,
+      "evidence_count": 2,
+      "citations_valid": 2,
+      "empty_evidence": false,
+      "usage": {
+        "prompt_tokens": 586,
+        "completion_tokens": 213,
+        "total_tokens": 799,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 586
+      },
+      "cost_usd": "0.0002157",
+      "start_utc": "2026-11-27T11:47:23.581537+00:00",
+      "http_status": 200,
+      "error": null,
+      "tariff": "off_peak",
+      "latency_ms": 1327.47
+    }
+  ]
+}

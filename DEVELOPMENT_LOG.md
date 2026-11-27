@@ -170,3 +170,21 @@ P2-005 独立迁移已在本地完成，首提 d2203461afeecede471b81c5ff708b24a
 已变更双语 README、example.env、协作文件和 CI，仅在独立目录统一换行与清理遗留 Markdown 尾空白。首次差异检查发现尾空白，初次修复因 Windows 默认 GBK 解码失败；随后使用 UTF-8 与字节级处理通过。新目录原无 Git 身份，使用账号 noreply，仅配置于新仓库。
 
 HTTPS 推送失败，Git 报 Recv failure: Connection was reset，独立 curl 探测报 SSL/TLS connection timeout。失败发生在远程访问阶段，认证是否可用尚未确认。源项目和原 origin 未改。下一步恢复本机到 GitHub 的连接及必要的 Git 凭据，重新确认目标仍为空且私有，再正常推送，不强推。待 GitHub 核验后补记远程交付与 CI 状态。
+
+## Issue #3 · 事实比较离线验证
+
+原根目录脚本虽不在 pytest 默认 testpaths，导入和执行仍会调用模型。已拆出六个合成案例到 evaluation/fact_comparator_live_cases.json，observed_status 全为 null；根脚本需要显式 --live，纯导入无调用。fc05 仅确认数值等价，可比范围缺失，保留原预期但标记歧义；fc02 的简短引文未明示所有结构化条件。
+
+修复同 ID 的两段证据相互覆盖，逐字检查各段且不拼接。非字符串状态与引用来源按无效输出处理，避免不可哈希类型异常。Windows 默认文本写入产生 CRLF 导致初次 diff --check 失败，转换本次四个修改文件为 LF 后通过。
+
+项目 Python 使用 .venv/p0-test/run_p0.py 离线启动器，定向 tests/test_fact_comparator_offline.py --tb=short 为 18 通过（0.15 秒），完整 --tb=short 为 67 通过（19.14 秒），均无失败或跳过。未读取 .env 或调用模型。三态语义准确率、空证据策略与事实级定位仍待独立验证。分支 codex/issue-3-fact-comparator，未提交或推送。
+
+## Issue #3 · DeepSeek 六题语义实测
+
+2026-11-27 以冻结提交 9efa678daf5a949f1687b70552abbbd1c70c2c0b 的六题执行 deepseek-flash，获批预算 US$0.01。每题一次，共 6 次，不重试。正确 5/6，原始 JSON 6/6，逐字引用 12/12，空证据 0/6。API 返回 3585 输入、1166 输出 token，按非峰时官方费率核算 US$0.00123735。fc01 缺时间条件，模型仍判 conflict。保留失败与冻结标签，未改提示词。
+
+## 2026-11-27 · Issue #3 版本冻结
+
+2026-11-27 在运行相关 25 个本地文件与 PR HEAD `ee4cc7a28a935d33d55b6aa004c87f4b81d4edd6` 的 Git blob SHA 全部一致后执行隔离启动验收。Gradio 从 `rag_demo.demo` 以 `demo.launch(server_name="127.0.0.1", server_port=<空闲端口>, share=False, inbrowser=False, css=CSS, js=THEME_JS)` 启动，`GET /` 与 `/config` 均为 200，配置包含组件。FastAPI 从 `api_router.app` 以 `uvicorn.run(app, host="127.0.0.1", port=<空闲端口>)` 启动，状态与 OpenAPI 均为 200；两页合成 PDF 上传为 200，实际解析并发布 FAISS/BM25 索引，状态显示 2 块；空白上传返回 422，索引仍为 2 块。禁用 dotenv、后端探测和模型下载，使用固定数组替代文档 embedding。未运行真实回答或 Ollama；两进程均已停止。
+
+未发现阻止交付的运行故障。默认脚本的全接口监听通过验收启动参数约束，保留为部署注意事项。本轮未改代码、依赖或 main。
