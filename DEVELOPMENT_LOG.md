@@ -178,3 +178,7 @@ HTTPS 推送失败，Git 报 Recv failure: Connection was reset，独立 curl �
 修复同 ID 的两段证据相互覆盖，逐字检查各段且不拼接。非字符串状态与引用来源按无效输出处理，避免不可哈希类型异常。Windows 默认文本写入产生 CRLF 导致初次 diff --check 失败，转换本次四个修改文件为 LF 后通过。
 
 项目 Python 使用 .venv/p0-test/run_p0.py 离线启动器，定向 tests/test_fact_comparator_offline.py --tb=short 为 18 通过（0.15 秒），完整 --tb=short 为 67 通过（19.14 秒），均无失败或跳过。未读取 .env 或调用模型。三态语义准确率、空证据策略与事实级定位仍待独立验证。分支 codex/issue-3-fact-comparator，未提交或推送。
+
+## Issue #3 · DeepSeek 六题语义实测
+
+2026-11-27 以冻结提交 9efa678daf5a949f1687b70552abbbd1c70c2c0b 的六题执行 deepseek-flash，获批预算 US$0.01。每题一次，共 6 次，不重试。正确 5/6，原始 JSON 6/6，逐字引用 12/12，空证据 0/6。API 返回 3585 输入、1166 输出 token，按非峰时官方费率核算 US$0.00123735。fc01 缺时间条件，模型仍判 conflict。保留失败与冻结标签，未改提示词。
