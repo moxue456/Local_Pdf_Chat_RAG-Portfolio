@@ -1,0 +1,381 @@
+{
+  "history": {
+    "bm25": {
+      "metrics": [
+        0.8928571428571429,
+        0.5238095238095238,
+        0.623392793017306,
+        2.034400007687509,
+        3.0515099060721687
+      ],
+      "misses": [
+        "q06",
+        "q07"
+      ],
+      "errors": {}
+    },
+    "dense": {
+      "metrics": [
+        0.8571428571428571,
+        0.6190476190476191,
+        0.6452909070446438,
+        34.410149964969605,
+        76.0616699932143
+      ],
+      "misses": [
+        "q07",
+        "q09",
+        "q14",
+        "q15"
+      ],
+      "errors": {}
+    },
+    "hybrid": {
+      "metrics": [
+        0.8571428571428571,
+        0.6309523809523809,
+        0.6546430322997479,
+        64.30109997745603,
+        83.83442498743533
+      ],
+      "misses": [
+        "q07",
+        "q09",
+        "q14",
+        "q15"
+      ],
+      "errors": {}
+    },
+    "rrf": {
+      "metrics": [
+        0.9642857142857143,
+        0.5952380952380952,
+        0.6860273142158758,
+        53.549650008790195,
+        75.84532000473698
+      ],
+      "misses": [
+        "q07"
+      ],
+      "errors": {}
+    },
+    "rrf_cross_encoder": {
+      "metrics": [
+        1.0,
+        0.9642857142857143,
+        0.9736378395408184,
+        6001.68044999009,
+        8395.859245036261
+      ],
+      "misses": [],
+      "errors": {}
+    }
+  },
+  "history_config": {
+    "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "cross_encoder_revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "device": "cpu",
+    "cpu_threads": 4,
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.10.11",
+    "torch": "2.14.1+cpu",
+    "sentence_transformers": "6.1.0",
+    "chunk_size": 400,
+    "chunk_overlap": 40,
+    "hybrid_alpha": 0.7,
+    "rrf_constant": 60,
+    "candidate_budget": 10,
+    "k": 5,
+    "documents": {
+      "atlas-a.pdf": "bdacf05faea5c4f2ff4059ce52b445bc71b17d58341fa622fd01a857ec3cc3a2",
+      "atlas-b.pdf": "4d091227a712456af1a1d0c7826269c56f04c970a5a0b388bbd5121ce388607c",
+      "atlas-a-bulletin.txt": "01e0278637842da04c6083c6d1796e45e702dd758dafa174c9570a5a7c5da7ff",
+      "warehouse.md": "2b0efa6267569c4780c10d171c03aa6fb62437a8c226bd1538dcd9e26ca556c1",
+      "alarm-codes.txt": "ca0d0de4b1b0d3996a587518399bd2358109a3e05b5d9c2449a715a85ed4dc2b"
+    },
+    "development_set_sha256": "f0042414afc5cf68f5733d82cf9bc978c53a3a13d309c32a673a1d54c20acf80",
+    "test_set_sha256": "d8b9bc747891a92fdf3a1fe87a277973055300d85e16eca06d04d4cd185c0f4d",
+    "chunks": 7,
+    "repetitions": 3
+  },
+  "replay18": {
+    "bm25": {
+      "metrics": [
+        0.8928571428571429,
+        0.5238095238095238,
+        0.623392793017306,
+        0.48755000170785934,
+        0.7051750006212386
+      ],
+      "misses": [
+        "q06",
+        "q07"
+      ],
+      "errors": {}
+    },
+    "dense": {
+      "metrics": [
+        0.8571428571428571,
+        0.6190476190476191,
+        0.6452909070446438,
+        12.725849999696948,
+        14.850205005132011
+      ],
+      "misses": [
+        "q07",
+        "q09",
+        "q14",
+        "q15"
+      ],
+      "errors": {}
+    },
+    "hybrid": {
+      "metrics": [
+        0.8571428571428571,
+        0.6309523809523809,
+        0.6546430322997479,
+        12.632450001547113,
+        15.941685001962467
+      ],
+      "misses": [
+        "q07",
+        "q09",
+        "q14",
+        "q15"
+      ],
+      "errors": {}
+    },
+    "rrf": {
+      "metrics": [
+        0.9642857142857143,
+        0.5952380952380952,
+        0.6860273142158758,
+        12.961149997863686,
+        16.187280002486656
+      ],
+      "misses": [
+        "q07"
+      ],
+      "errors": {}
+    },
+    "rrf_cross_encoder": {
+      "metrics": [
+        1.0,
+        0.9642857142857143,
+        0.9736378395408184,
+        1353.8409000029787,
+        1840.7068049993538
+      ],
+      "misses": [],
+      "errors": {}
+    }
+  },
+  "replay18_config": {
+    "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "cross_encoder_revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "device": "cpu",
+    "cpu_threads": 4,
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.10.11",
+    "torch": "2.14.1+cpu",
+    "sentence_transformers": "6.1.0",
+    "chunk_size": 400,
+    "chunk_overlap": 40,
+    "hybrid_alpha": 0.7,
+    "rrf_constant": 60,
+    "candidate_budget": 10,
+    "k": 5,
+    "documents": {
+      "atlas-a.pdf": "bdacf05faea5c4f2ff4059ce52b445bc71b17d58341fa622fd01a857ec3cc3a2",
+      "atlas-b.pdf": "4d091227a712456af1a1d0c7826269c56f04c970a5a0b388bbd5121ce388607c",
+      "atlas-a-bulletin.txt": "01e0278637842da04c6083c6d1796e45e702dd758dafa174c9570a5a7c5da7ff",
+      "warehouse.md": "2b0efa6267569c4780c10d171c03aa6fb62437a8c226bd1538dcd9e26ca556c1",
+      "alarm-codes.txt": "ca0d0de4b1b0d3996a587518399bd2358109a3e05b5d9c2449a715a85ed4dc2b"
+    },
+    "development_set_sha256": "5cf6286fb2420130d4879a3bd0957db6fbfe0f21a14d2625acd52afb7c7cf0a2",
+    "test_set_sha256": "12905e6026b74428f8ac77f6a751df759417f0955c5b2b6ffeb417a4ec96f696",
+    "chunks": 7,
+    "repetitions": 3
+  },
+  "replay42": {
+    "bm25": {
+      "metrics": [
+        0.8382352941176471,
+        0.5563725490196079,
+        0.6269499670277802,
+        0.5607000020972919,
+        0.7722100021055666
+      ],
+      "misses": [
+        "q06",
+        "q20",
+        "q24",
+        "q25",
+        "q26",
+        "q32"
+      ],
+      "errors": {}
+    },
+    "dense": {
+      "metrics": [
+        0.7794117647058824,
+        0.5475490196078432,
+        0.5770994133041256,
+        13.08430000062799,
+        17.199599998639307
+      ],
+      "misses": [
+        "q05",
+        "q06",
+        "q07",
+        "q09",
+        "q14",
+        "q15",
+        "q20",
+        "q24",
+        "q25",
+        "q26",
+        "q32"
+      ],
+      "errors": {}
+    },
+    "hybrid": {
+      "metrics": [
+        0.8235294117647058,
+        0.5808823529411765,
+        0.6239587408088404,
+        12.890250000054948,
+        16.74823000321339
+      ],
+      "misses": [
+        "q06",
+        "q07",
+        "q14",
+        "q20",
+        "q24",
+        "q25",
+        "q26",
+        "q32"
+      ],
+      "errors": {}
+    },
+    "rrf": {
+      "metrics": [
+        0.8235294117647058,
+        0.5441176470588235,
+        0.6150635503563635,
+        12.802399996871827,
+        15.212275000521911
+      ],
+      "misses": [
+        "q06",
+        "q07",
+        "q20",
+        "q24",
+        "q25",
+        "q26",
+        "q32"
+      ],
+      "errors": {}
+    },
+    "rrf_cross_encoder": {
+      "metrics": [
+        0.9117647058823529,
+        0.9117647058823529,
+        0.8923087881826055,
+        2398.5291000026336,
+        3901.0413750012913
+      ],
+      "misses": [
+        "q20",
+        "q24",
+        "q25",
+        "q26"
+      ],
+      "errors": {}
+    }
+  },
+  "replay42_config": {
+    "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "cross_encoder_revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "device": "cpu",
+    "cpu_threads": 4,
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.10.11",
+    "torch": "2.14.1+cpu",
+    "sentence_transformers": "6.1.0",
+    "chunk_size": 400,
+    "chunk_overlap": 40,
+    "hybrid_alpha": 0.7,
+    "rrf_constant": 60,
+    "candidate_budget": 10,
+    "k": 5,
+    "documents": {
+      "atlas-a.pdf": "bdacf05faea5c4f2ff4059ce52b445bc71b17d58341fa622fd01a857ec3cc3a2",
+      "atlas-b.pdf": "4d091227a712456af1a1d0c7826269c56f04c970a5a0b388bbd5121ce388607c",
+      "atlas-a-bulletin.txt": "01e0278637842da04c6083c6d1796e45e702dd758dafa174c9570a5a7c5da7ff",
+      "warehouse.md": "2b0efa6267569c4780c10d171c03aa6fb62437a8c226bd1538dcd9e26ca556c1",
+      "alarm-codes.txt": "ca0d0de4b1b0d3996a587518399bd2358109a3e05b5d9c2449a715a85ed4dc2b",
+      "boreal-pump.pdf": "38ef343e2bc673a27f2b8a667a54c31c925172a9d8409e0e7097781ed9bdc6e1",
+      "cirrus-unit.pdf": "c8f1bafd4a8478836991eeab77d0a92ff8bf214185f58a3e10a605333a838d15",
+      "delta-cooler.pdf": "95692680c67e581f52cd1de37ea7beebf73258c04314d651a4ac00fab0a48c27",
+      "ember-motor.pdf": "dec838daa1dc44574465ca2feccd4d7b8a25f0aaf3df0e1eaaec9d54c243d1c2",
+      "boreal-service-note.txt": "7a0494321dacf2750ba77a3e5e1c0b88f0e5880c8038cada5fc54fcd94f9e3d3",
+      "synthetic-parts.txt": "c8413794d380c5dc2e06a29317d7cdf817979290f461c1229af9432483978d8c",
+      "synthetic-dispatch.txt": "f26457bf56e2c283b5ca531c5860c9f64c914de19c58ed15e6a56a97d92f8822",
+      "ember-field-note.txt": "7d301006e3f2ddd32d710ed4c62bbae28d26ecbc60cd7b8f0d3d6546f61b7038"
+    },
+    "development_set_sha256": "5cf6286fb2420130d4879a3bd0957db6fbfe0f21a14d2625acd52afb7c7cf0a2",
+    "test_set_sha256": "cd0f289daf6f0fa5579c768f07af2c6996b89b890d0c9d99b94b6b0f5970dd0a",
+    "chunks": 21,
+    "repetitions": 1
+  },
+  "datasets": {
+    "v1": {
+      "sha256": "12905e6026b74428f8ac77f6a751df759417f0955c5b2b6ffeb417a4ec96f696",
+      "n": 18,
+      "types": {
+        "keyword": 3,
+        "paraphrase": 3,
+        "multi_document": 2,
+        "cross_page": 2,
+        "unanswerable": 4,
+        "conflict": 2,
+        "source_disambiguation": 2
+      },
+      "answerable": 14
+    },
+    "v2": {
+      "sha256": "cd0f289daf6f0fa5579c768f07af2c6996b89b890d0c9d99b94b6b0f5970dd0a",
+      "n": 42,
+      "types": {
+        "keyword": 3,
+        "paraphrase": 3,
+        "multi_document": 2,
+        "cross_page": 2,
+        "unanswerable": 4,
+        "conflict": 2,
+        "source_disambiguation": 2,
+        "单文档": 6,
+        "跨页": 3,
+        "同义改写": 4,
+        "冲突": 3,
+        "多文档": 4,
+        "无答案": 4
+      },
+      "answerable": 34
+    },
+    "dev": {
+      "sha256": "5cf6286fb2420130d4879a3bd0957db6fbfe0f21a14d2625acd52afb7c7cf0a2",
+      "n": 8,
+      "types": {
+        "multi_document": 3,
+        "keyword": 2,
+        "paraphrase": 1,
+        "unanswerable": 1,
+        "conflict": 1
+      },
+      "answerable": 7
+    }
+  }
+}
