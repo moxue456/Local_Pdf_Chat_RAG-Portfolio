@@ -2,7 +2,7 @@
 
 上传文档、用自然语言提问，并通过文件名、页码和引文回查回答依据。提供 Gradio 页面和 FastAPI 接口，适合在本机检查文档问答的检索、生成和引用行为。
 
-基于 Will Wei 的 MIT 开源项目。上游提供文档问答界面、API 和混合检索，Portfolio 补充统一解析、双索引原子发布、结构化引用、回归测试和检索消融。展示与评测基于 `main` 的冻结提交 `2287922ff7b4c57d7b17a38f1e2db91d5cc8db31`。[上游源码](https://github.com/weiwill88/Local_Pdf_Chat_RAG/tree/38b39f641a5228673fc46a64c802307e2e6d5209) · [MIT 许可](LICENSE) · [面试项目概览](PORTFOLIO_OVERVIEW.md)
+基于 Will Wei 的 MIT 开源项目。上游提供文档问答界面、API 和混合检索，Portfolio 补充统一解析、双索引原子发布、结构化引用、回归测试和检索消融。展示与评测基于 `main` 的冻结提交 `2287922ff7b4c57d7b17a38f1e2db91d5cc8db31`。[上游源码](https://github.com/weiwill88/Local_Pdf_Chat_RAG/tree/38b39f641a5228673fc46a64c802307e2e6d5209) · [MIT 许可](LICENSE) · [项目概览](PORTFOLIO_OVERVIEW.md)
 
 ## 工作流程
 
@@ -78,7 +78,7 @@ curl.exe -X POST -F "file=@demo-corpus/atlas-a.pdf" http://127.0.0.1:8000/api/up
 Invoke-RestMethod -Uri http://127.0.0.1:8000/api/ask -Method Post -ContentType 'application/json' -Body (@{question='AX-17 的额定压力是多少？';model_choice='ollama';enable_web_search=$false;include_candidates=$true} | ConvertTo-Json)
 ```
 
-本次在冻结版的现有 Python 3.10 环境验证了 Gradio 首页（HTTP 200）、FastAPI OpenAPI 与状态接口（HTTP 200），以及空知识库问答拒答。依赖命令通过 `--dry-run --no-index` 核对，干净环境的联网安装未重新执行。Ollama 本机端口未监听，因此有证据的真实生成与引用演示仍待录制。
+本次在冻结版的现有 Python 3.10 环境验证了 Gradio 首页（HTTP 200）、FastAPI OpenAPI 与状态接口（HTTP 200），以及空知识库问答拒答。依赖命令通过 `--dry-run --no-index` 核对，干净环境的联网安装未重新执行。
 
 运行离线回归可安装开发依赖，然后在相同 checkout 执行测试。请先完成依赖安装。
 
@@ -90,9 +90,3 @@ $env:HF_HUB_OFFLINE = '1'
 $env:GRADIO_ANALYTICS_ENABLED = 'False'
 .\.venv\Scripts\python.exe -m pytest
 ```
-
-## 演示与边界
-
-待补真实运行截图或短视频。建议使用合成 PDF，依次录制 `atlas-a.pdf` 上传成功、AX-17 额定压力的回答与第 1 页引用、超出语料范围的问题获得拒答。此前上游示例 PDF 和截图的分发授权尚待确认。
-
-当前适合单进程、本机实验。索引随进程结束消失，扫描件 OCR、多用户隔离、真实业务语料质量及大规模吞吐尚未验证。后续可先复盘前十候选漏证据，再测试候选规模与重排预算的取舍。
